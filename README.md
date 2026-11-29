@@ -129,7 +129,7 @@ Official Security Considerations from the [Official MCP Specification Rev: 2025-
 
 ## 🧑‍🚀 Tools and code
 
-- (27.11.2026) [mcprism by HUA503](https://github.com/HUA503/mcprism) - Go CLI for MCP configuration and source-code security checks (JS/TS, Python, Go, Rust), Registry metadata audits, and policy enforcement in CI with SARIF. Static scans run offline; live metadata enumeration is opt-in and never calls tools.
+- (29.11.2026) [mcprism by HUA503](https://github.com/HUA503/mcprism) - Go CLI for MCP configuration and source-code security checks, including bounded MCP handler SAST for JS/TS, Python, Go, Rust, Java, Kotlin, Swift, and C#. Also audits official Registry metadata and supports policy-as-code in CI with SARIF. Static config/source scans run offline by default; live metadata enumeration is opt-in and never calls tools.
 - [MCP Audit Extension - Audit and log all GitHub Copilot MCP tool calls in VSCode with ease](https://github.com/Agentity-com/mcp-audit-extension)
 - [Secure MCP - Security auditing tool to detect MCP vulnerabilities and misconfigurations by makalin](https://github.com/makalin/SecureMCP)
 - [mcp-context-protector - Security wrapper for MCP servers by trailofbits](https://github.com/trailofbits/mcp-context-protector)
