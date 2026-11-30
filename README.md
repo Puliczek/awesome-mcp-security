@@ -23,39 +23,32 @@ Everything you need to know about Model Context Protocol (MCP) security.
   - 💻 [Other Useful Resources](#-other-useful-resources)
  
 ## 📔 Security Considerations
-Official Security Considerations from the [Official MCP Specification Rev: 2025-03-26](https://modelcontextprotocol.io/specification/2025-03-26/server/tools)
+A short summary of the [official MCP specification](https://modelcontextprotocol.io/specification/2026-07-28), revision **2026-07-28**. The specification is the source of truth.
 
-> [!NOTE] 
-> 15.04.2025: The current MCP [auth specification](https://modelcontextprotocol.io/specification/2025-03-26/basic/authorization) is in progress of being replaced by a more [robust specification](https://github.com/modelcontextprotocol/specification/pull/284). Please join the conversation if you have concerns around the current auth specification.
+> [!WARNING]
+> Tools represent arbitrary code execution. Tool descriptions and annotations are untrusted unless they come from a trusted server, and a human **SHOULD** always be able to deny a tool call.
 
-- Servers **MUST**:
-  - Validate all tool inputs
-  - Implement proper access controls
-  - Rate limit tool invocations
-  - Sanitize tool outputs
-    
-- Clients **SHOULD**:
-  - Prompt for user confirmation on sensitive operations
-  - Show tool inputs to the user before calling the server, to avoid malicious or accidental data exfiltration
-  - Validate tool results before passing to LLM
-  - Implement timeouts for tool calls
-  - Log tool usage for audit purposes
-    
-> [!WARNING]  
-> For trust & safety and security, clients **MUST** consider tool annotations to be untrusted unless they come from trusted servers.
+#### Key principles ([spec](https://modelcontextprotocol.io/specification/2026-07-28#security-and-trust-%26-safety))
 
-> [!WARNING]  
-> For trust & safety and security, there **SHOULD** always be a human in the loop* with the ability to deny tool invocations.
->
-> Applications **SHOULD**:
->
-> - Provide UI that makes clear which tools are being exposed to the AI model.
-> - Insert clear visual indicators when tools are invoked.
-> - Present confirmation prompts to the user for operations, to ensure a human is in the loop.
+- **User consent and control** - users explicitly consent to data access and actions, and keep control over what is shared
+- **Data privacy** - hosts get consent before exposing user data to servers and don't send it elsewhere without consent
+- **Tool safety** - hosts get consent before invoking any tool, and users should understand what each tool does
 
-> [!NOTE]  
-> *Human-in-the-Loop (HITL) means that user help monitor and guide automated tasks, like deciding whether to accept tool requests in Cursor.
- 
+#### Attacks covered by the official [Security Best Practices](https://modelcontextprotocol.io/specification/2026-07-28/basic/security_best_practices)
+
+| Attack | In short |
+|---|---|
+| [Confused deputy](https://modelcontextprotocol.io/specification/2026-07-28/basic/security_best_practices#confused-deputy-problem) | MCP proxy servers to third-party APIs let malicious clients skip user consent |
+| [Token passthrough](https://modelcontextprotocol.io/specification/2026-07-28/basic/security_best_practices#token-passthrough) | a server accepts and forwards tokens that were not issued to it |
+| [SSRF](https://modelcontextprotocol.io/specification/2026-07-28/basic/security_best_practices#server-side-request-forgery-ssrf) | a malicious server makes the client request internal addresses or cloud metadata |
+| [State handle hijacking](https://modelcontextprotocol.io/specification/2026-07-28/basic/security_best_practices#state-handle-hijacking) | guessed or leaked state handles (cart ID, workflow ID) passed as tool arguments |
+| [Local MCP server compromise](https://modelcontextprotocol.io/specification/2026-07-28/basic/security_best_practices#local-mcp-server-compromise) | local servers run with direct access to the user's system |
+| [OAuth URL validation](https://modelcontextprotocol.io/specification/2026-07-28/basic/security_best_practices#oauth-authorization-url-validation) | malicious authorization URLs lead to XSS or RCE in the client |
+| [Mix-up attacks](https://modelcontextprotocol.io/specification/2026-07-28/basic/security_best_practices#mix-up-attacks) | a malicious authorization server tricks the client into sending it codes meant for another |
+| [Scope minimization](https://modelcontextprotocol.io/specification/2026-07-28/basic/security_best_practices#scope-minimization) | overly broad scopes increase the damage of a leaked token |
+
+See also: [Tools: Security Considerations](https://modelcontextprotocol.io/specification/2026-07-28/server/tools#security-considerations) (server MUSTs and client SHOULDs) and [Authorization](https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization).
+
 ## 📃 Papers
 
 - (2026-11) [Per-Attack Blocking Hides Catalog Vulnerability: A Weakest-Link Analysis of Tool Manifests by Karthik Karunanithi](https://arxiv.org/abs/2611.31338)
