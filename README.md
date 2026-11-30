@@ -141,6 +141,7 @@ Official Security Considerations from the [Official MCP Specification Rev: 2025-
 
 ## 🧑‍🚀 Tools and code
 
+- (21.10.2026) [Preloop - Open-source AI agent control plane: every MCP tool and model call allowed, denied or held for a human, budgeted and recorded by preloop](https://github.com/preloop/preloop)
 - (18.08.2026) [Doberman by fu351](https://github.com/fu351/Doberman-Core) - Runtime authorization layer that gates every MCP tool call (pass / approve / block) before it executes. Fails closed, with TOTP step-up and a redacted audit log.
 - (27.07.2026) [Humanbound by humanbound](https://github.com/humanbound/humanbound) - Open source adversarial testing engine, SDK, and CLI for AI agents. Runs live-endpoint, multi-turn, and tool-abuse tests against your agent, then converts findings into deployable guardrail rules.
 - (09.07.2026) [mcp-observatory by KryptosAI](https://github.com/KryptosAI/mcp-observatory) - Test, secure, and monitor MCP servers before agents depend on them. Attack simulation, schema drift detection, health scoring, SARIF integration.
