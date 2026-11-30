@@ -152,6 +152,7 @@ Official Security Considerations from the [Official MCP Specification Rev: 2025-
 ## 🧑‍🚀 Tools and code
 
 - (12.11.2026) [Kontext by Kontext Security](https://kontext.security) - Runtime authorization and risk monitoring for AI agents, including MCP tool calls intercepted at supported pre-tool-use hooks. [Source](https://github.com/kontext-security/kontext).
+- (01.11.2026) [Loopthink](https://www.loopthink.ai) - Hosted MCP gateway that puts SSO, per-group tool permissions, field-level masking and a per-call audit log in front of business systems and APIs.
 - (26.10.2026) [AEGIS by Escape Studio](https://github.com/antropos17/Aegis) - Windows-first desktop agent monitoring with opt-in validating MCP gateways for explicitly configured stdio, loopback HTTP and pinned HTTPS routes; MIT, beta.
 - (24.10.2026) [AgentWarden by Praesi Technologies](https://agentwarden.praesi-technologies.com/) - Desktop app for macOS and Windows that monitors AI coding agents, flags indirect prompt injection from MCP tool results, and scans installed skills, plugins and MCP servers for malicious instructions. Closed source, free tier.
 - (21.10.2026) [Preloop - Open-source AI agent control plane: every MCP tool and model call allowed, denied or held for a human, budgeted and recorded by preloop](https://github.com/preloop/preloop)
