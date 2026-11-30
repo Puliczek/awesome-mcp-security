@@ -82,6 +82,7 @@ Official Security Considerations from the [Official MCP Specification Rev: 2025-
 ## 📕 Articles, X threads and Blog Posts
 
 - (05.11.2026) [MCP Explained: Break it - interactive walkthrough of MCP attacks (tool poisoning, rug pulls, tool shadowing, token passthrough, prompt injection, elicitation phishing), each played message by message, with and without a gateway by Runlayer](https://mcp-explained.com/#poisoning)
+- (24.10.2026) [More than one public MCP server in four can do something nobody can undo: a scan of 800 registry servers by Rinsoft](https://github.com/RinwallDev/rinwall/blob/master/research/2026-10-public-mcp-scan.md)
 - (10.10.2026) [Listing Swap: 1,075 MCP servers now point somewhere new under the same name by Redthread](https://redthreadsec.com/blog/mcp-listing-swap)
 - (06.10.2026) [Fix MCP OAuth 401 and 403 Errors by Praesidia Team](https://praesidia.ai/blog/mcp-oauth-troubleshooting-401-403)
 - (19.09.2026) [State of MCP server security, September 2026 by mcp.market](https://mcp.market/research/state-of-mcp-security-september-2026)
