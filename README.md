@@ -80,6 +80,7 @@ See also: [Tools: Security Considerations](https://modelcontextprotocol.io/speci
 
 ### 2026
 
+- (28.11.2026) [Auditing the Top 20 Open-Source MCP Servers by Vipin Singh](https://github.com/vssinghh/leaktap/blob/master/docs/mcp-top-20-audit.md) - Reproducible two-layer static and live-wiretap audit of the 20 most-starred standalone MCP server repos on GitHub (startup outbound calls, default-on telemetry, CLI-flag credentials, and 470 hashed live tool schemas).
 - (23.11.2026) [MCP server read-only modes, tested: what got through on fifty-three servers by VariantGate](https://variantgate.com/articles/mcp-server-read-only-modes)
 - (23.11.2026) [State of MCP security: what we saw grading 69,322 servers by Amir Nardimon](https://dev.to/anardimontlv/state-of-mcp-security-what-we-saw-grading-69322-servers-52hd)
 - (06.11.2026) [NetSuite SuiteAgents and MCP: audit what your AI can write before it posts by Agents Finance](https://agentsfinance.io/entries/guide-netsuite-suiteagents-mcp-write-tools-brennan-2026/) - Classifies the 25 NetSuite MCP Standard Tools by read, attach, write and execute risk for finance teams, with a step-by-step audit before a live connector and a Python policy checker tested on fixtures
