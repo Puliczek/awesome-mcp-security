@@ -151,6 +151,7 @@ Official Security Considerations from the [Official MCP Specification Rev: 2025-
 - (12.11.2026) [Kontext by Kontext Security](https://kontext.security) - Runtime authorization and risk monitoring for AI agents, including MCP tool calls intercepted at supported pre-tool-use hooks. [Source](https://github.com/kontext-security/kontext).
 - (26.10.2026) [AEGIS by Escape Studio](https://github.com/antropos17/Aegis) - Windows-first desktop agent monitoring with opt-in validating MCP gateways for explicitly configured stdio, loopback HTTP and pinned HTTPS routes; MIT, beta.
 - (21.10.2026) [Preloop - Open-source AI agent control plane: every MCP tool and model call allowed, denied or held for a human, budgeted and recorded by preloop](https://github.com/preloop/preloop)
+- (14.09.2026) [Small Print by Nick Costa](https://smallprint.dev) - Nightly record of what MCP servers and agent skills tell your agent: every version hashed and diffed, changes graded by published rules. Free plan and MIT-licensed CLI.
 - (10.09.2026) [Speakeasy AI Control Plane](https://www.speakeasy.com/product/ai-control-plane) - Control plane for connecting, securing, controlling and observing agents, MCP servers and skills.
 - (02.09.2026) [Bifrost by Maxim AI](https://github.com/maximhq/bifrost) - Open-source AI gateway with MCP gateway support, guardrails and provider routing for model and tool traffic.
 - (21.08.2026) [SealGate](https://sealgate.ai) - Auth, RBAC and data-loss-prevention gateway for MCP and agentic AI.
