@@ -208,6 +208,7 @@ Official Security Considerations from the [Official MCP Specification Rev: 2025-
 
 ## 💻 Other Useful Resources
 
+- (13.11.2026) [MCP & LLM Gateways vendor map by Prompt Security](https://startups.prompt.security/categories/mcp-gateway) - Map of 100+ companies building MCP gateways, MCP scanners and tool-call controls for AI agents, with each one's capabilities, deployment model and funding.
 - (24.09.2026) [Orca AI Incident Archive by Continuum-AI-Corp](https://github.com/Continuum-AI-Corp/Orca-AI-Incident-Archive) - Open database of real-world AI agent security incidents, each with a primary source, including MCP-related ones.
 - [Awesome Cybersecurity Agentic AI](https://github.com/raphabot/awesome-cybersecurity-agentic-ai) - Collection of resources on using AI agents for security use cases
 - (31.03.2025) [I gave Claude root access to my server... Model Context Protocol explained by Fireship](https://www.youtube.com/watch?v=HyzlYwjoXOQ)
