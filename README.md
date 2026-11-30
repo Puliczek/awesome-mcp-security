@@ -79,6 +79,7 @@ Official Security Considerations from the [Official MCP Specification Rev: 2025-
 
 ## 📕 Articles, X threads and Blog Posts
 
+- (05.11.2026) [MCP Explained: Break it - interactive walkthrough of MCP attacks (tool poisoning, rug pulls, tool shadowing, token passthrough, prompt injection, elicitation phishing), each played message by message, with and without a gateway by Runlayer](https://mcp-explained.com/#poisoning)
 - (10.10.2026) [Listing Swap: 1,075 MCP servers now point somewhere new under the same name by Redthread](https://redthreadsec.com/blog/mcp-listing-swap)
 - (13.09.2026) [SSRF to live cloud-credential theft in an MCP fetch server, start to finish by Dishant Desle](https://desledishant10.github.io/mcp-witness/docs/ssrf-mcp-server-fetch)
 - (13.09.2026) [DNS rebinding across HTTP-transport MCP servers by Dishant Desle](https://desledishant10.github.io/mcp-witness/docs/dns-rebinding-http-mcp-servers)
