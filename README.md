@@ -200,6 +200,7 @@ Official Security Considerations from the [Official MCP Specification Rev: 2025-
 - [MCP-Dandan](https://github.com/82ch/MCP-Dandan) - Desktop security tool for real-time monitoring, threat detection, and control of MCP tool invocations.
 
 ## 💾 MCP Security Servers
+- (13.11.2026) [OffSeq Threat Radar MCP Server by OffSeq](https://radar.offseq.com/api-docs?tab=mcp) - Hosted MCP server for vulnerability intelligence: CVE lookups with CISA KEV, EPSS and public exploits, SBOM scans and IOC checks.
 - (25.10.2026) [Safeguard MCP Server by Safeguard-sh](https://safeguard.sh/mcp) - Remote MCP server (OAuth) for the Safeguard supply chain security platform: look up projects, SBOMs, findings and vulnerabilities with EPSS and CISA KEV context.
 - (11.10.2026) [jshookmcp by vmoranv](https://github.com/vmoranv/jshookmcp) - MCP workspace for instrumenting a real browser (CDP control of a signed-in Chrome session, network interception with TLS keylog, DOM/network hooks, bundle deobfuscation) so agents can observe actual behavior during security research and reverse engineering.
 - (09.10.2026) [REA by morluto](https://github.com/morluto/rea) - Local CLI and MCP server for agent-assisted reverse engineering of native binaries, JavaScript/Electron apps, and .NET assemblies.
