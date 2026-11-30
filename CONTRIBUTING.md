@@ -23,6 +23,8 @@ Papers use `(YYYY-MM)`, the month the paper was published. Articles and videos u
 
 Keep NEW on TOP of section 🤠
 
+In **Tools and code**, add your entry on top of the matching subsection (Scanners & auditing, Gateways & proxies, Runtime protection & audit, or Testing & vulnerable labs).
+
 One pull request per entry (or per set of links from the same source). Don't change other entries, the formatting or the line endings.
 
 <br><br>
