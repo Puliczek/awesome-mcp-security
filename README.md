@@ -132,6 +132,7 @@ Official Security Considerations from the [Official MCP Specification Rev: 2025-
 
 ## 🧑‍🚀 Tools and code
 
+- (09.07.2026) [mcp-observatory by KryptosAI](https://github.com/KryptosAI/mcp-observatory) - Test, secure, and monitor MCP servers before agents depend on them. Attack simulation, schema drift detection, health scoring, SARIF integration.
 - (29.05.2026) [Immunity Agent - runtime security layer for AI coding agents that scans installed MCP servers and skills for dangerous patterns and enforces policy at the tool-call boundary, by PrismorSec](https://github.com/PrismorSec/immunity-agent)
 - (18.03.2026) [MCPProxy - Open-source MCP gateway with BM25 tool discovery, quarantine-based security, Docker isolation, and OAuth 2.1 by smart-mcp-proxy](https://github.com/smart-mcp-proxy/mcpproxy-go)
 - (16.03.2026) [ShellWard by jnMetaCode](https://github.com/jnMetaCode/shellward) - AI agent security middleware with 8-layer defense: prompt injection detection, DLP-style data flow tracking, dangerous command blocking, PII detection. Works as SDK or OpenClaw plugin. Zero dependencies.
