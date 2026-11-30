@@ -86,6 +86,7 @@ Official Security Considerations from the [Official MCP Specification Rev: 2025-
 - (13.09.2026) [SSRF to live cloud-credential theft in an MCP fetch server, start to finish by Dishant Desle](https://desledishant10.github.io/mcp-witness/docs/ssrf-mcp-server-fetch)
 - (13.09.2026) [DNS rebinding across HTTP-transport MCP servers by Dishant Desle](https://desledishant10.github.io/mcp-witness/docs/dns-rebinding-http-mcp-servers)
 - (28.08.2026) [We Probed Every Remote Server in the Official MCP Registry. Here's What 140,284 Tool Descriptions Actually Say by Fetchgate](https://fetchgate.dev/blog/mcp-registry-audit-2026)
+- (24.08.2026) [The MCP server you approved is not the one running tomorrow by Santosh Kumar Puppala](https://norviq.dev/blog/the-mcp-server-you-approved/)
 - (17.07.2026) [Asana's MCP server let one company's AI agent see another company's projects by RAGBleed](https://www.ragbleed.com/case/016-asana-mcp-cross-tenant)
 - (06.07.2026) [Kong Konnect's MCP server could be tricked into acting as a confused deputy by RAGBleed](https://www.ragbleed.com/case/014-kong-konnect-mcp-confused-deputy)
 - (14.06.2026) [I tried to break my own MCP prompt-injection detector. One class of attack walks straight through by Aleksandr Churilov](https://dev.to/churik5/i-tried-to-break-my-own-mcp-prompt-injection-detector-one-class-of-attack-walks-straight-through--4534)
