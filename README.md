@@ -143,6 +143,7 @@ Official Security Considerations from the [Official MCP Specification Rev: 2025-
 
 ## 🧑‍🚀 Tools and code
 
+- (26.10.2026) [AEGIS by Escape Studio](https://github.com/antropos17/Aegis) - Windows-first desktop agent monitoring with opt-in validating MCP gateways for explicitly configured stdio, loopback HTTP and pinned HTTPS routes; MIT, beta.
 - (21.10.2026) [Preloop - Open-source AI agent control plane: every MCP tool and model call allowed, denied or held for a human, budgeted and recorded by preloop](https://github.com/preloop/preloop)
 - (18.08.2026) [Doberman by fu351](https://github.com/fu351/Doberman-Core) - Runtime authorization layer that gates every MCP tool call (pass / approve / block) before it executes. Fails closed, with TOTP step-up and a redacted audit log.
 - (27.07.2026) [Humanbound by humanbound](https://github.com/humanbound/humanbound) - Open source adversarial testing engine, SDK, and CLI for AI agents. Runs live-endpoint, multi-turn, and tool-abuse tests against your agent, then converts findings into deployable guardrail rules.
