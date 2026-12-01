@@ -80,6 +80,7 @@ See also: [Tools: Security Considerations](https://modelcontextprotocol.io/speci
 
 ### 2026
 
+- (30.11.2026) [No login required: the most common MCP vulnerability by Dmitry Sergeev (DevLab)](https://mcp.devlab.group/research) - A study of 4,133 open-source MCP servers: 137 vulnerabilities confirmed in the code, the most common being a server that answers anyone on the network without a login. Code examples of each class, fixes, and the disclosure outcomes.
 - (28.11.2026) [Auditing the Top 20 Open-Source MCP Servers by Vipin Singh](https://github.com/vssinghh/leaktap/blob/master/docs/mcp-top-20-audit.md) - Static and live audit of the 20 most-starred MCP servers: default-on telemetry, outbound calls on startup, API keys in CLI flags and 470 live tool schemas.
 - (23.11.2026) [MCP server read-only modes, tested: what got through on fifty-three servers by VariantGate](https://variantgate.com/articles/mcp-server-read-only-modes)
 - (23.11.2026) [State of MCP security: what we saw grading 69,322 servers by Amir Nardimon](https://dev.to/anardimontlv/state-of-mcp-security-what-we-saw-grading-69322-servers-52hd)
