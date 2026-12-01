@@ -198,6 +198,7 @@ See also: [Tools: Security Considerations](https://modelcontextprotocol.io/speci
 - (20.02.2026) [Cordum by cordum-io](https://github.com/cordum-io/cordum) - Agent orchestration platform with a native MCP server: a safety kernel evaluates policies before any tool executes, output scanning checks tool results for PII, secrets and prompt injection, and every tool call and policy decision is audited.
 - [MCP Defender - Blocks malicious MCP traffic](https://github.com/MCP-Defender/MCP-Defender)
 - [MCP-Dandan](https://github.com/82ch/MCP-Dandan) - Desktop security tool for real-time monitoring, threat detection, and control of MCP tool invocations.
+- [MCPDiet](https://github.com/Gong-shijie/mcpdiet) - Open-core MCP security auditor, token-budget profiler, and cross-IDE config sync CLI (plus a zero-upload client-side web scanner at [mcp.runglab.dev](https://mcp.runglab.dev)). Detects hardcoded secrets (`MCP001`), unpinned `npx @latest` / cleartext HTTP supply-chain risks (`MCP002`), cross-IDE config drift (`MCP003`), hidden Unicode Tag (`U+E0000–U+E007F`) / BiDi Trojan Source & prompt-injection tool poisoning (`MCP004`), and context token bloat (`MCP005`), with SARIF 2.1.0 CI output.
 
 ### Testing & vulnerable labs
 
