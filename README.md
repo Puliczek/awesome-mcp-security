@@ -87,6 +87,7 @@ See also: [Tools: Security Considerations](https://modelcontextprotocol.io/speci
 - (24.10.2026) [More than one public MCP server in four can do something nobody can undo: a scan of 800 registry servers by Rinsoft](https://github.com/RinwallDev/rinwall/blob/master/research/2026-10-public-mcp-scan.md)
 - (10.10.2026) [Listing Swap: 1,075 MCP servers now point somewhere new under the same name by Redthread](https://redthreadsec.com/blog/mcp-listing-swap)
 - (06.10.2026) [Fix MCP OAuth 401 and 403 Errors by Praesidia Team](https://praesidia.ai/blog/mcp-oauth-troubleshooting-401-403)
+- (27.09.2026) [MCP servers are your agents' third-party scripts by Drew Post](https://yorkermonitoring.com/blog/mcp-servers-are-your-agents-third-party-scripts) - Applies what web teams learned about third-party scripts to MCP tools: definitions fetched at runtime can change underneath an agent, and hashing them between runs catches a rug pull.
 - (19.09.2026) [State of MCP server security, September 2026 by mcp.market](https://mcp.market/research/state-of-mcp-security-september-2026)
 - (15.09.2026) [How to find every MCP server on your developer laptops by Brian McManus](https://www.alyria.ai/blog/how-to-find-mcp-servers-on-developer-laptops)
 - (13.09.2026) [SSRF to live cloud-credential theft in an MCP fetch server, start to finish by Dishant Desle](https://desledishant10.github.io/mcp-witness/docs/ssrf-mcp-server-fetch)
