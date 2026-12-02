@@ -159,6 +159,7 @@ See also: [Tools: Security Considerations](https://modelcontextprotocol.io/speci
 
 ### Scanners & auditing
 
+- (02.12.2026) [MCPStamp Check](https://www.mcpstamp.com/check/) - Free hosted MCP server security, schema, and protocol compliance validator for auditing live Streamable HTTP endpoints.
 - (14.09.2026) [Small Print by Nick Costa](https://smallprint.dev) - Nightly record of what MCP servers and agent skills tell your agent: every version hashed and diffed, changes graded by published rules. Free plan and MIT-licensed CLI.
 - (09.07.2026) [mcp-observatory by ClearFrame](https://github.com/clearframes/mcp-observatory) - Test, secure, and monitor MCP servers before agents depend on them. Attack simulation, schema drift detection, health scoring, SARIF integration.
 - (09.03.2026) [g0 by Guard0](https://github.com/guard0-ai/g0) - Control layer for AI agents: scans MCP server configurations with 1,200+ security rules, detects rug-pull attacks via tool description hash pinning, discovers shadow AI services and tests agents against adversarial payloads, with findings mapped to the OWASP Agentic Top 10.
