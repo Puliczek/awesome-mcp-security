@@ -172,6 +172,7 @@ See also: [Tools: Security Considerations](https://modelcontextprotocol.io/speci
 
 ### Gateways & proxies
 
+- (03.12.2026) [Agent Nexus](https://agentnexus.app) - Real-time discovery, tool schema drift checks, and live availability probes for Model Context Protocol servers and APIs with cryptographic health receipts.
 - (01.12.2026) [Scalekit](https://www.scalekit.com) - Hosted MCP gateway that connects AI agents to 1,100+ apps and 55,000+ tools. Each tool call runs with the end user's own credentials from a token vault, each agent only sees the tools it is given, and every call is audit-logged. Closed source, [free plan](https://www.scalekit.com/pricing).
 - (01.11.2026) [Loopthink](https://www.loopthink.ai) - Hosted MCP gateway that puts SSO, per-group tool permissions, field-level masking and a per-call audit log in front of business systems and APIs.
 - (10.09.2026) [Speakeasy AI Control Plane](https://www.speakeasy.com/product/ai-control-plane) - Control plane for connecting, securing, controlling and observing agents, MCP servers and skills.
