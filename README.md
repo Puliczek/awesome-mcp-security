@@ -80,6 +80,7 @@ See also: [Tools: Security Considerations](https://modelcontextprotocol.io/speci
 
 ### 2026
 
+- (03.12.2026) [The bigger model failed our prompt-injection tests by refusing to work by PlumbNote](https://stepan4002.github.io/plumbcheck/blog/tool-safety-benchmark.html) - Prompt injections hidden in tool results, 144 tool-using agent runs on two local models: dangerous calls were rare, but the 20B model mostly failed by abandoning its legitimate task, and once claimed a lookup it never made.
 - (28.11.2026) [Auditing the Top 20 Open-Source MCP Servers by Vipin Singh](https://github.com/vssinghh/leaktap/blob/master/docs/mcp-top-20-audit.md) - Static and live audit of the 20 most-starred MCP servers: default-on telemetry, outbound calls on startup, API keys in CLI flags and 470 live tool schemas.
 - (23.11.2026) [MCP server read-only modes, tested: what got through on fifty-three servers by VariantGate](https://variantgate.com/articles/mcp-server-read-only-modes)
 - (23.11.2026) [State of MCP security: what we saw grading 69,322 servers by Amir Nardimon](https://dev.to/anardimontlv/state-of-mcp-security-what-we-saw-grading-69322-servers-52hd)
