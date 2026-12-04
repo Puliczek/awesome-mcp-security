@@ -93,6 +93,7 @@ See also: [Tools: Security Considerations](https://modelcontextprotocol.io/speci
 - (15.09.2026) [How to find every MCP server on your developer laptops by Brian McManus](https://www.alyria.ai/blog/how-to-find-mcp-servers-on-developer-laptops)
 - (13.09.2026) [SSRF to live cloud-credential theft in an MCP fetch server, start to finish by Dishant Desle](https://desledishant10.github.io/mcp-witness/docs/ssrf-mcp-server-fetch)
 - (13.09.2026) [DNS rebinding across HTTP-transport MCP servers by Dishant Desle](https://desledishant10.github.io/mcp-witness/docs/dns-rebinding-http-mcp-servers)
+- (02.09.2026) [OWASP MCP Top 10 hands-on exercises by RansomLeak](https://ransomleak.com/blog/owasp-mcp-top-10-training-course/) - Ten interactive browser exercises, one for each OWASP MCP Top 10 risk. Free, no account required.
 - (28.08.2026) [We Probed Every Remote Server in the Official MCP Registry. Here's What 140,284 Tool Descriptions Actually Say by Fetchgate](https://fetchgate.dev/blog/mcp-registry-audit-2026)
 - (24.08.2026) [The MCP server you approved is not the one running tomorrow by Santosh Kumar Puppala](https://norviq.dev/blog/the-mcp-server-you-approved/)
 - (17.07.2026) [Asana's MCP server let one company's AI agent see another company's projects by RAGBleed](https://www.ragbleed.com/case/016-asana-mcp-cross-tenant)
