@@ -236,6 +236,7 @@ See also: [Tools: Security Considerations](https://modelcontextprotocol.io/speci
 
 ## 💻 Other Useful Resources
 
+- (04.12.2026) [Agentic Go-Live Checklist by ProdAgentLab](https://github.com/prodagentlab/agentic-go-live-checklist) - A free MIT-licensed 15-point binary pass/fail pre-deployment checklist for production AI agents, mapped to the OWASP Agentic Top 10 (ASI01–ASI10), including MCP server pinning and tool-gateway controls.
 - (13.11.2026) [MCP & LLM Gateways vendor map by Prompt Security](https://startups.prompt.security/categories/mcp-gateway) - Map of 100+ companies building MCP gateways, MCP scanners and tool-call controls for AI agents, with each one's capabilities, deployment model and funding.
 - (24.09.2026) [Orca AI Incident Archive by Continuum-AI-Corp](https://github.com/Continuum-AI-Corp/Orca-AI-Incident-Archive) - Open database of real-world AI agent security incidents, each with a primary source, including MCP-related ones.
 - (20.07.2026) [MCP Drift Report by Gautam Bharti](https://mcpindex.ai/drift-report) - Measurements of silent tool-contract changes across remote servers in the official MCP registry, with a citable [Edition v1 dataset](https://doi.org/10.5281/zenodo.21449150).
