@@ -206,6 +206,7 @@ See also: [Tools: Security Considerations](https://modelcontextprotocol.io/speci
 - [Damn Vulnerable MCP Server by harishsg993010](https://github.com/harishsg993010/damn-vulnerable-MCP-server)
 
 ## 💾 MCP Security Servers
+- (04.12.2026) [ipapi.is MCP Server by NikolaiT](https://github.com/NikolaiT/ipapi.is-mcp) - Open-source (MIT) IP intelligence and log-triage MCP server (hosted Streamable HTTP at `https://mcp.ipapi.is/mcp`, local stdio via `npx ipapi.is-mcp`, or air-gapped against local `.ipdb`/`.mmdb`): named VPN exit nodes, Tor, proxies, abuser feed counts, reverse DNS, ASN, and false-positive warnings for CGNAT, Starlink, and corporate SWGs.
 - (13.11.2026) [OffSeq Threat Radar MCP Server by OffSeq](https://radar.offseq.com/api-docs?tab=mcp) - Hosted MCP server for vulnerability intelligence: CVE lookups with CISA KEV, EPSS and public exploits, SBOM scans and IOC checks.
 - (25.10.2026) [Safeguard MCP Server by Safeguard-sh](https://safeguard.sh/mcp) - Remote MCP server (OAuth) for the Safeguard supply chain security platform: look up projects, SBOMs, findings and vulnerabilities with EPSS and CISA KEV context.
 - (11.10.2026) [jshookmcp by vmoranv](https://github.com/vmoranv/jshookmcp) - MCP workspace for instrumenting a real browser (CDP control of a signed-in Chrome session, network interception with TLS keylog, DOM/network hooks, bundle deobfuscation) so agents can observe actual behavior during security research and reverse engineering.
