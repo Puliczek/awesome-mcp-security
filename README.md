@@ -216,6 +216,7 @@ See also: [Tools: Security Considerations](https://modelcontextprotocol.io/speci
 - [Damn Vulnerable MCP Server by harishsg993010](https://github.com/harishsg993010/damn-vulnerable-MCP-server)
 
 ## 💾 MCP Security Servers
+- (04.12.2026) [ShipBastion by zColdWater](https://shipbastion.com) - Free hosted read-only pre-launch security, DNS email auth (SPF/DMARC), and AI-crawler readiness MCP server (`https://api.shipbastion.com/mcp`) for inspecting HTTP security headers, TLS/HTTPS posture, exposed client-side secrets, and robots/sitemap/llms.txt soft-404s.
 - (02.12.2026) [vulntel by rozetyp](https://vulntel.com) - Free hosted MCP server for vulnerability intelligence: CVEs ranked by CISA KEV, EPSS and SSVC, distro-backport verdicts for server banners, a fact-check for hallucinated CVE claims, and assets newly in bug-bounty scope.
 - (13.11.2026) [OffSeq Threat Radar MCP Server by OffSeq](https://radar.offseq.com/api-docs?tab=mcp) - Hosted MCP server for vulnerability intelligence: CVE lookups with CISA KEV, EPSS and public exploits, SBOM scans and IOC checks.
 - (25.10.2026) [Safeguard MCP Server by Safeguard-sh](https://safeguard.sh/mcp) - Remote MCP server (OAuth) for the Safeguard supply chain security platform: look up projects, SBOMs, findings and vulnerabilities with EPSS and CISA KEV context.
