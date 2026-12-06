@@ -168,6 +168,7 @@ See also: [Tools: Security Considerations](https://modelcontextprotocol.io/speci
 
 ### Scanners & auditing
 
+- (06.12.2026) [ColdMemory audit-mcp by ColdStack](https://github.com/coldstack-dev/coldstack) - Apache-2.0, zero-dependency Python stdlib CLI (`uvx coldmemory audit-mcp`) that auto-discovers local MCP configs across Claude Code, Claude Desktop, Cursor, Windsurf, OpenCode, Codex, and T3 Code, probes `tools/list`, and audits per-server tool counts, context token tax, and startup latency (with `--no-probe` inventory mode, `--markdown`, and `--json`).
 - (03.12.2026) [Frame by lambdasec](https://github.com/lambdasec/frame) - Open source (Apache-2.0) static analyzer that scans MCP server source for hidden characters and non-literal text in tool names, descriptions and schemas, and follows tool arguments and model output to dangerous sinks. Offline, no LLM needed. CLI, GitHub Action and MCP server.
 - (14.09.2026) [Small Print by Nick Costa](https://smallprint.dev) - Nightly record of what MCP servers and agent skills tell your agent: every version hashed and diffed, changes graded by published rules. Free plan and MIT-licensed CLI.
 - (09.07.2026) [mcp-observatory by ClearFrame](https://github.com/clearframes/mcp-observatory) - Test, secure, and monitor MCP servers before agents depend on them. Attack simulation, schema drift detection, health scoring, SARIF integration.
