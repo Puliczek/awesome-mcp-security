@@ -105,6 +105,7 @@ See also: [Tools: Security Considerations](https://modelcontextprotocol.io/speci
 - (02.09.2026) [OWASP MCP Top 10 hands-on exercises by RansomLeak](https://ransomleak.com/blog/owasp-mcp-top-10-training-course/) - Ten interactive browser exercises, one for each OWASP MCP Top 10 risk. Free, no account required.
 - (28.08.2026) [We Probed Every Remote Server in the Official MCP Registry. Here's What 140,284 Tool Descriptions Actually Say by Fetchgate](https://fetchgate.dev/blog/mcp-registry-audit-2026)
 - (24.08.2026) [The MCP server you approved is not the one running tomorrow by Santosh Kumar Puppala](https://norviq.dev/blog/the-mcp-server-you-approved/)
+- (30.07.2026) [MCP Server Security: The Questions a PM Should Ask Before Shipping One by Abdul Hannan Shaikh](https://soch.ahshaikh.com/blog/mcp-security-questions-for-pms/) - Twelve questions for whoever makes the ship-or-don't call on an MCP server, each traced to a public incident, CVE or spec requirement (postmark-mcp, the Oura Ring MCP clone, Asana's cross-tenant exposure, the GitHub MCP issue injection, CVE-2025-54136, CVE-2025-6514), with a blank answer column for the review meeting.
 - (17.07.2026) [Asana's MCP server let one company's AI agent see another company's projects by RAGBleed](https://www.ragbleed.com/case/016-asana-mcp-cross-tenant)
 - (06.07.2026) [Kong Konnect's MCP server could be tricked into acting as a confused deputy by RAGBleed](https://www.ragbleed.com/case/014-kong-konnect-mcp-confused-deputy)
 - (14.06.2026) [I tried to break my own MCP prompt-injection detector. One class of attack walks straight through by Aleksandr Churilov](https://dev.to/churik5/i-tried-to-break-my-own-mcp-prompt-injection-detector-one-class-of-attack-walks-straight-through--4534)
@@ -169,6 +170,7 @@ See also: [Tools: Security Considerations](https://modelcontextprotocol.io/speci
 
 ### Scanners & auditing
 
+- (07.12.2026) [MCP Scanner by Cisco AI Defense](https://github.com/cisco-ai-defense/mcp-scanner) - Open source (Apache-2.0) Python CLI and REST API that scans MCP servers' tools, prompts, resources and source code with YARA rules, optional LLM-based analysis and the optional Cisco AI Defense API; also supports offline scans of exported tool definitions for CI.
 - (03.12.2026) [Frame by lambdasec](https://github.com/lambdasec/frame) - Open source (Apache-2.0) static analyzer that scans MCP server source for hidden characters and non-literal text in tool names, descriptions and schemas, and follows tool arguments and model output to dangerous sinks. Offline, no LLM needed. CLI, GitHub Action and MCP server.
 - (14.09.2026) [Small Print by Nick Costa](https://smallprint.dev) - Nightly record of what MCP servers and agent skills tell your agent: every version hashed and diffed, changes graded by published rules. Free plan and MIT-licensed CLI.
 - (09.07.2026) [mcp-observatory by ClearFrame](https://github.com/clearframes/mcp-observatory) - Test, secure, and monitor MCP servers before agents depend on them. Attack simulation, schema drift detection, health scoring, SARIF integration.
@@ -180,6 +182,7 @@ See also: [Tools: Security Considerations](https://modelcontextprotocol.io/speci
 - [mcpscan.ai](https://mcpscan.ai/)
 - [MCP-Shield – Detect security issues in MCP servers by riseandignite](https://github.com/riseandignite/mcp-shield)
 - [Snyk Agent Scan (formerly mcp-scan by invariantlabs-ai)](https://github.com/snyk/agent-scan)
+- [OLEG x402 Security & Audit MCP Server](https://x402.fored.id) - Remote Streamable HTTP MCP server ([/mcp](https://x402.fored.id/mcp)) & HTTP 402 (Base USDC) API with 220 security, Solidity/MEV, GDPR/AI Act, JSON/CSV PII sanitizer, TLS/DNS, and GitHub audit tools ([docs](https://fored.id/audit)).
 
 ### Gateways & proxies
 
@@ -221,6 +224,8 @@ See also: [Tools: Security Considerations](https://modelcontextprotocol.io/speci
 - [Damn Vulnerable MCP Server by harishsg993010](https://github.com/harishsg993010/damn-vulnerable-MCP-server)
 
 ## 💾 MCP Security Servers
+- (08.12.2026) [Page check by Astroware](https://check.astroware.ai) - Free tool that checks a web page for hidden text addressed to AI agents. Agents can call it over MCP at `https://check.astroware.ai/mcp` (tools `read_page`, `check_page`, `check_content`) with no sign-up.
+- (07.12.2026) [Scanify MCP Server by techkar1m](https://scanify.to/developers/agents) - Hosted MCP server that checks a link before an agent opens it, and a sign-in or payment page before it types a password or pays, answering allow, review or block with the reasons. Free without a key.
 - (02.12.2026) [vulntel by rozetyp](https://vulntel.com) - Free hosted MCP server for vulnerability intelligence: CVEs ranked by CISA KEV, EPSS and SSVC, distro-backport verdicts for server banners, a fact-check for hallucinated CVE claims, and assets newly in bug-bounty scope.
 - (13.11.2026) [OffSeq Threat Radar MCP Server by OffSeq](https://radar.offseq.com/api-docs?tab=mcp) - Hosted MCP server for vulnerability intelligence: CVE lookups with CISA KEV, EPSS and public exploits, SBOM scans and IOC checks.
 - (25.10.2026) [Safeguard MCP Server by Safeguard-sh](https://safeguard.sh/mcp) - Remote MCP server (OAuth) for the Safeguard supply chain security platform: look up projects, SBOMs, findings and vulnerabilities with EPSS and CISA KEV context.
