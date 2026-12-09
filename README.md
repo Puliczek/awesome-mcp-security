@@ -200,6 +200,7 @@ See also: [Tools: Security Considerations](https://modelcontextprotocol.io/speci
 
 ### Runtime protection & audit
 
+- (11.12.2026) [PIC Standard by pic-standard](https://github.com/pic-standard/pic-standard) - Open standard and SDK that makes an agent justify every high-impact MCP tool call with a signed proposal, verified before the tool runs. Fail-closed MCP guard, live-argument binding so a changed argument is refused, unmapped tools denied by default.
 - (07.12.2026) [Vigil SOC by DeepTempo](https://github.com/Vigil-SOC/vigil) - Open-source (Apache 2.0) AI SOC that governs MCP-using agents: declare each agent in Git, judge its behavior from spans, gateway and identity logs, and block it at agentgateway with a Deny rule after a person approves. [Write-up](https://www.deeptempo.ai/blogs/agent-security-on-vigils-own-architecture)
 - (03.12.2026) [Vestige by samvallad33](https://github.com/samvallad33/vestige) - Local-first Rust command guardrail and signed audit log for AI coding agents. Blocks destructive shell commands and secret leaks before execution (102 deterministic rules) and verifies offline in-toto/DSSE PR proofs.
 - (01.12.2026) [kosa8](https://kosa8.com) - Agent hooks put checks in front of every MCP call, shell command and file access a coding agent makes, record each decision to a signed audit log, and run untrusted code in sealed microVMs with host-enforced egress rules. Hosted product with a free plan. [Docs](https://docs.kosa8.com/guides/agent-hooks/)
