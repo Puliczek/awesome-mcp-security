@@ -182,6 +182,7 @@ See also: [Tools: Security Considerations](https://modelcontextprotocol.io/speci
 - [mcpscan.ai](https://mcpscan.ai/)
 - [MCP-Shield – Detect security issues in MCP servers by riseandignite](https://github.com/riseandignite/mcp-shield)
 - [Snyk Agent Scan (formerly mcp-scan by invariantlabs-ai)](https://github.com/snyk/agent-scan)
+- [OLEG x402 Security & Audit MCP Server](https://x402.fored.id) - Remote Streamable HTTP MCP server ([/mcp](https://x402.fored.id/mcp)) & HTTP 402 (Base USDC) API with 220 security, Solidity/MEV, GDPR/AI Act, JSON/CSV PII sanitizer, TLS/DNS, and GitHub audit tools ([docs](https://fored.id/audit)).
 
 ### Gateways & proxies
 
