@@ -51,6 +51,7 @@ See also: [Tools: Security Considerations](https://modelcontextprotocol.io/speci
 
 ## 📃 Papers
 
+- (2026-12) [Sorka: Deterministic Capability Mediation, Value-Level Provenance, and Offline-Verifiable Smart Receipts for Unmodified AI Agents by Dmitrii Kargaev](https://github.com/Shipmate-agency/sorka/blob/main/docs/PAPER.md)
 - (2026-11) [Per-Attack Blocking Hides Catalog Vulnerability: A Weakest-Link Analysis of Tool Manifests by Karthik Karunanithi](https://arxiv.org/abs/2611.31338)
 - (2026-09) [Position: Trustworthy Model Context Protocol Enables Responsible Agentic AI! (ICML 2026 position paper) by Arjhun Swaminathan, Anika Hannemann](https://proceedings.mlr.press/v306/swaminathan26a.html)
 - (2026-05) [A First Measurement Study on Authentication Security in Real-World Remote MCP Servers by Huijun Zhou, Xiaohan Zhang, Haozhe Zhang, Haoyang Zhang, Mi Zhang, Min Yang](https://arxiv.org/abs/2605.22333)
