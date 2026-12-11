@@ -264,6 +264,7 @@ See also: [Tools: Security Considerations](https://modelcontextprotocol.io/speci
 - (17.03.2025) [Model Context Protocol (MCP): The Key To Agentic AI by Jack Herrington](https://www.youtube.com/watch?v=VChRPFUzJGA)
 - [Official MCP Specification (latest)](https://modelcontextprotocol.io/specification/latest)
 - [Model Context Protocol - Official MCP website](https://modelcontextprotocol.io/) 
+- [AgentAtlas - Open directory of MCP servers with one-paste install configs](https://agentatlas.dev)
 
  
 # 😎 Contributing
