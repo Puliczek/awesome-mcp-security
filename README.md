@@ -23,6 +23,8 @@ Everything you need to know about Model Context Protocol (MCP) security.
   - 💻 [Other Useful Resources](#-other-useful-resources)
  
 ## 📔 Security Considerations
+
+- [money-agent-guard-mcp](https://github.com/mheci/money-agent-guard-mcp) - AI Agent Security Firewall MCP server for prompt injection/jailbreak detection, SSRF URL validation, and 13-class secret vault redaction.
 A short summary of the [official MCP specification](https://modelcontextprotocol.io/specification/2026-07-28), revision **2026-07-28**. The specification is the source of truth.
 
 > [!WARNING]
