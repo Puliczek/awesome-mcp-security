@@ -170,6 +170,7 @@ See also: [Tools: Security Considerations](https://modelcontextprotocol.io/speci
 
 ### Scanners & auditing
 
+- (12.12.2026) [ClawGuard by ApatheticMioz](https://github.com/ApatheticMioz/clawguard) - Zero-dependency Node CLI that audits agent harness configs, MCP server definitions, and SKILL.md files on disk: plaintext credentials, unpinned packages, curl-pipe-bash skills, hidden comment payloads, wildcard permissions, auto-approved MCP servers. Local-first complement to live server probing; JSON output and exit codes for CI. MIT.
 - (07.12.2026) [MCP Scanner by Cisco AI Defense](https://github.com/cisco-ai-defense/mcp-scanner) - Open source (Apache-2.0) Python CLI and REST API that scans MCP servers' tools, prompts, resources and source code with YARA rules, optional LLM-based analysis and the optional Cisco AI Defense API; also supports offline scans of exported tool definitions for CI.
 - (03.12.2026) [Frame by lambdasec](https://github.com/lambdasec/frame) - Open source (Apache-2.0) static analyzer that scans MCP server source for hidden characters and non-literal text in tool names, descriptions and schemas, and follows tool arguments and model output to dangerous sinks. Offline, no LLM needed. CLI, GitHub Action and MCP server.
 - (14.09.2026) [Small Print by Nick Costa](https://smallprint.dev) - Nightly record of what MCP servers and agent skills tell your agent: every version hashed and diffed, changes graded by published rules. Free plan and MIT-licensed CLI.
