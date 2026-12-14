@@ -200,6 +200,7 @@ See also: [Tools: Security Considerations](https://modelcontextprotocol.io/speci
 
 ### Runtime protection & audit
 
+- (14.12.2026) [AgentSight by eunomia-bpf](https://github.com/eunomia-bpf/agentsight) - Open-source (MIT) eBPF-based runtime observability and tracing for AI agents that intercepts TLS-encrypted LLM traffic, MCP stdio, and Linux kernel/process events from outside the agent to causally correlate intent with OS actions without modifying agent code. [Paper](https://arxiv.org/abs/2508.02736)
 - (07.12.2026) [Vigil SOC by DeepTempo](https://github.com/Vigil-SOC/vigil) - Open-source (Apache 2.0) AI SOC that governs MCP-using agents: declare each agent in Git, judge its behavior from spans, gateway and identity logs, and block it at agentgateway with a Deny rule after a person approves. [Write-up](https://www.deeptempo.ai/blogs/agent-security-on-vigils-own-architecture)
 - (03.12.2026) [Vestige by samvallad33](https://github.com/samvallad33/vestige) - Local-first Rust command guardrail and signed audit log for AI coding agents. Blocks destructive shell commands and secret leaks before execution (102 deterministic rules) and verifies offline in-toto/DSSE PR proofs.
 - (01.12.2026) [kosa8](https://kosa8.com) - Agent hooks put checks in front of every MCP call, shell command and file access a coding agent makes, record each decision to a signed audit log, and run untrusted code in sealed microVMs with host-enforced egress rules. Hosted product with a free plan. [Docs](https://docs.kosa8.com/guides/agent-hooks/)
