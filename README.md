@@ -256,6 +256,7 @@ See also: [Tools: Security Considerations](https://modelcontextprotocol.io/speci
 
 ## 💻 Other Useful Resources
 
+- (14.12.2026) [agent-postmortems by Swarm Proof](https://github.com/swarmproof/agent-postmortems) - Structured public database of 180+ sourced AI-agent failures (realized incidents and demonstrated hazards, including MCP tool-poisoning and sandbox escapes) with an open schema and JSON feeds.
 - (13.11.2026) [MCP & LLM Gateways vendor map by Prompt Security](https://startups.prompt.security/categories/mcp-gateway) - Map of 100+ companies building MCP gateways, MCP scanners and tool-call controls for AI agents, with each one's capabilities, deployment model and funding.
 - (24.09.2026) [Orca AI Incident Archive by Continuum-AI-Corp](https://github.com/Continuum-AI-Corp/Orca-AI-Incident-Archive) - Open database of real-world AI agent security incidents, each with a primary source, including MCP-related ones.
 - (20.07.2026) [MCP Drift Report by Gautam Bharti](https://mcpindex.ai/drift-report) - Measurements of silent tool-contract changes across remote servers in the official MCP registry, with a citable [Edition v1 dataset](https://doi.org/10.5281/zenodo.21449150).
