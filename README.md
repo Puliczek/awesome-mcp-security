@@ -51,6 +51,7 @@ See also: [Tools: Security Considerations](https://modelcontextprotocol.io/speci
 
 ## 📃 Papers
 
+- (2026-12) [AgentWAF: Securing the Model Context Protocol at Runtime - An Empirical Audit of 90 MCP Servers and Two-Layer Inline Enforcement by Vivek Parikh](https://doi.org/10.5281/zenodo.25198682)
 - (2026-11) [Per-Attack Blocking Hides Catalog Vulnerability: A Weakest-Link Analysis of Tool Manifests by Karthik Karunanithi](https://arxiv.org/abs/2611.31338)
 - (2026-09) [Position: Trustworthy Model Context Protocol Enables Responsible Agentic AI! (ICML 2026 position paper) by Arjhun Swaminathan, Anika Hannemann](https://proceedings.mlr.press/v306/swaminathan26a.html)
 - (2026-05) [A First Measurement Study on Authentication Security in Real-World Remote MCP Servers by Huijun Zhou, Xiaohan Zhang, Haozhe Zhang, Haoyang Zhang, Mi Zhang, Min Yang](https://arxiv.org/abs/2605.22333)
@@ -200,6 +201,7 @@ See also: [Tools: Security Considerations](https://modelcontextprotocol.io/speci
 
 ### Runtime protection & audit
 
+- (15.12.2026) [AgentWAF by vivekparikh-ideas](https://github.com/vivekparikh-ideas/agentwaf) - Open-source (Apache 2.0) single-binary Go inline firewall and OS sandbox for MCP agents. Enforces cross-transport session taint IFC across stdio and HTTP/SSE, SHA-256 tool schema pinning, inline SSE secret redaction, and macOS Seatbelt / Docker `--no-net` kernel isolation (< 1 ms median). Includes a [client-side .mcp.json Security Grader](https://vivekparikh-ideas.github.io/agentwaf/).
 - (07.12.2026) [Vigil SOC by DeepTempo](https://github.com/Vigil-SOC/vigil) - Open-source (Apache 2.0) AI SOC that governs MCP-using agents: declare each agent in Git, judge its behavior from spans, gateway and identity logs, and block it at agentgateway with a Deny rule after a person approves. [Write-up](https://www.deeptempo.ai/blogs/agent-security-on-vigils-own-architecture)
 - (03.12.2026) [Vestige by samvallad33](https://github.com/samvallad33/vestige) - Local-first Rust command guardrail and signed audit log for AI coding agents. Blocks destructive shell commands and secret leaks before execution (102 deterministic rules) and verifies offline in-toto/DSSE PR proofs.
 - (01.12.2026) [kosa8](https://kosa8.com) - Agent hooks put checks in front of every MCP call, shell command and file access a coding agent makes, record each decision to a signed audit log, and run untrusted code in sealed microVMs with host-enforced egress rules. Hosted product with a free plan. [Docs](https://docs.kosa8.com/guides/agent-hooks/)
