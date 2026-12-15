@@ -65,6 +65,7 @@ See also: [Tools: Security Considerations](https://modelcontextprotocol.io/speci
 - (2025-04) [MCP Guardian: A Security-First Layer for Safeguarding MCP-Based AI System by Sonu Kumar, Anubhav Girdhar, Ritesh Patil, Divyansh Tripathi](https://arxiv.org/abs/2504.12757)
 - (2025-04) [MCP Safety Audit: LLMs with the Model Context Protocol Allow Major Security Exploits by Brandon Radosevich, John Halloran](https://arxiv.org/abs/2504.03767)
 - (2025-03) [Model Context Protocol (MCP): Landscape, Security Threats, and Future Research Directions by Xinyi Hou, Yanjie Zhao, Shenao Wang, Haoyu Wang](https://arxiv.org/abs/2503.23278)
+- (2025-03) [Defeating Prompt Injections by Design by Edoardo Debenedetti, Ilia Shumailov, Tianqi Fan, Jamie Hayes, Nicholas Carlini, Daniel Fabian, Christoph Kern, Chongyang Shi, Andreas Terzis, Florian Tramèr](https://arxiv.org/abs/2503.18813) - CaMeL: plan-then-execute with capability tags so untrusted tool output cannot steer control flow; official code at [google-research/camel-prompt-injection](https://github.com/google-research/camel-prompt-injection)
 
 ## 📺 Videos
 
