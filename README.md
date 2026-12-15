@@ -21,7 +21,8 @@ Everything you need to know about Model Context Protocol (MCP) security.
     - [Testing & vulnerable labs](#testing--vulnerable-labs)
   - 💾 [MCP Security Servers](#-mcp-security-servers)
   - 💻 [Other Useful Resources](#-other-useful-resources)
- 
+- [Teleion Org Brain & MCP Security Audit CLI](https://github.com/aidonerightcorp/awesome-ai-agent-security-and-guardrails) - Open-source 5-check OAuth 2.1 + fail-closed `401` MCP security grader CLI alongside a live 100/100 Grade A+ remote MCP Org Brain (`https://app.teleionlabs.com/mcp/v1`) with L0 prompt-injection/SSRF hard blocks.
+
 ## 📔 Security Considerations
 A short summary of the [official MCP specification](https://modelcontextprotocol.io/specification/2026-07-28), revision **2026-07-28**. The specification is the source of truth.
 
