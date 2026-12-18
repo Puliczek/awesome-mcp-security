@@ -1,4 +1,4 @@
-w<div align="center" >🤝 Show your support - give a ⭐️ if you liked the content
+<div align="center" >🤝 Show your support - give a ⭐️ if you liked the content
 </div>
 
 ---
