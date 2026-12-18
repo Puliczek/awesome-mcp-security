@@ -206,6 +206,7 @@ See also: [Tools: Security Considerations](https://modelcontextprotocol.io/speci
 
 ### Runtime protection & audit
 
+- (18.12.2026) [Soloknuckle by z99wE](https://github.com/z99wE/soloknuckle) - Open-source (ISC) zero-config local hygiene gate and stdio MCP server for AI coding agents and CI. Blocks risky shell commands, scans diffs for secrets/PII and forbidden patterns, and runs lint/typecheck/test/a11y gates before commit.
 - (14.12.2026) [AgentSight by eunomia-bpf](https://github.com/eunomia-bpf/agentsight) - Open-source (MIT) eBPF-based runtime observability and tracing for AI agents that intercepts TLS-encrypted LLM traffic, MCP stdio, and Linux kernel/process events from outside the agent to causally correlate intent with OS actions without modifying agent code. [Paper](https://arxiv.org/abs/2508.02736)
 - (11.12.2026) [PIC Standard by pic-standard](https://github.com/pic-standard/pic-standard) - Open standard and SDK that makes an agent justify every high-impact MCP tool call with a signed proposal, verified before the tool runs. Fail-closed MCP guard, live-argument binding so a changed argument is refused, unmapped tools denied by default.
 - (07.12.2026) [Vigil SOC by DeepTempo](https://github.com/Vigil-SOC/vigil) - Open-source (Apache 2.0) AI SOC that governs MCP-using agents: declare each agent in Git, judge its behavior from spans, gateway and identity logs, and block it at agentgateway with a Deny rule after a person approves. [Write-up](https://www.deeptempo.ai/blogs/agent-security-on-vigils-own-architecture)
