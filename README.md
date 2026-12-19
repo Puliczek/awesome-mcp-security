@@ -173,7 +173,8 @@ See also: [Tools: Security Considerations](https://modelcontextprotocol.io/speci
 
 ## 🧑‍🚀 Tools and code
 
-### Scanners & auditing
+### Scanners & auditing 
+- (19.12.2026) [Promptfoo](https://github.com/promptfoo/promptfoo) - Open-source LLM red-teaming and evaluation framework for testing AI agents and MCP servers
 
 - (09.12.2026) [Agent Reliability Analyzer by Trustabl](https://github.com/trustabl/agent-reliability-analyzer) - Open source (Apache-2.0) deterministic static scanner that inventories MCP servers, agents and tools in source code and flags unsafe tool definitions, missing timeouts and missing guardrails, with SARIF output; also runs as a stdio MCP server.
 - (07.12.2026) [MCP Scanner by Cisco AI Defense](https://github.com/cisco-ai-defense/mcp-scanner) - Open source (Apache-2.0) Python CLI and REST API that scans MCP servers' tools, prompts, resources and source code with YARA rules, optional LLM-based analysis and the optional Cisco AI Defense API; also supports offline scans of exported tool definitions for CI.
