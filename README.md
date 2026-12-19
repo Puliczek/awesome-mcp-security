@@ -223,6 +223,7 @@ See also: [Tools: Security Considerations](https://modelcontextprotocol.io/speci
 - (20.02.2026) [Cordum by cordum-io](https://github.com/cordum-io/cordum) - Agent orchestration platform with a native MCP server: a safety kernel evaluates policies before any tool executes, output scanning checks tool results for PII, secrets and prompt injection, and every tool call and policy decision is audited.
 - [MCP Defender - Blocks malicious MCP traffic](https://github.com/MCP-Defender/MCP-Defender)
 - [MCP-Dandan](https://github.com/82ch/MCP-Dandan) - Desktop security tool for real-time monitoring, threat detection, and control of MCP tool invocations.
+- [Riksu](https://github.com/cookit001/riksu) - Open-source WebAssembly security and governance runtime for AI agents with deterministic prompt-injection defense, runaway budget halts, MCP lockfile verification, and taint-flow tracking. ([Playground](https://cookit001.github.io/riksu/))
 
 ### Testing & vulnerable labs
 
