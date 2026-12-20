@@ -50,6 +50,7 @@ A short summary of the [official MCP specification](https://modelcontextprotocol
 See also: [Tools: Security Considerations](https://modelcontextprotocol.io/specification/2026-07-28/server/tools#security-considerations) (server MUSTs and client SHOULDs) and [Authorization](https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization).
 
 ## 📃 Papers
+
 - (2026-12) [Securing Agentic AI Workflows: Static Rule Auditing and Runtime Firewalling for Model Context Protocol (MCP) Ecosystems by Girish Ramesh Kukreja](https://doi.org/10.5281/zenodo.25284512)
 - (2026-11) [Per-Attack Blocking Hides Catalog Vulnerability: A Weakest-Link Analysis of Tool Manifests by Karthik Karunanithi](https://arxiv.org/abs/2611.31338)
 - (2026-09) [Position: Trustworthy Model Context Protocol Enables Responsible Agentic AI! (ICML 2026 position paper) by Arjhun Swaminathan, Anika Hannemann](https://proceedings.mlr.press/v306/swaminathan26a.html)
