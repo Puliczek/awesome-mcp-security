@@ -231,6 +231,7 @@ See also: [Tools: Security Considerations](https://modelcontextprotocol.io/speci
 - [Damn Vulnerable MCP Server by harishsg993010](https://github.com/harishsg993010/damn-vulnerable-MCP-server)
 
 ## 💾 MCP Security Servers
+- (20.12.2026) [TxGuard MCP Server by idioma](https://txguard.aiutino-sfida.workers.dev) - Pre-sign EVM transaction, EIP-712 signature, address, and token security firewall for AI agents across 6 EVM chains + Solana. Remote Streamable HTTP MCP at `https://txguard.aiutino-sfida.workers.dev/mcp` (13 read-only tools: free EIP-191 signed verdicts with no sign-up; optional full forensic reports via x402). [Source (MIT)](https://github.com/idioma/txguard).
 - (08.12.2026) [Page check by Astroware](https://check.astroware.ai) - Free tool that checks a web page for hidden text addressed to AI agents. Agents can call it over MCP at `https://check.astroware.ai/mcp` (tools `read_page`, `check_page`, `check_content`) with no sign-up.
 - (07.12.2026) [Scanify MCP Server by techkar1m](https://scanify.to/developers/agents) - Hosted MCP server that checks a link before an agent opens it, and a sign-in or payment page before it types a password or pays, answering allow, review or block with the reasons. Free without a key.
 - (02.12.2026) [vulntel by rozetyp](https://vulntel.com) - Free hosted MCP server for vulnerability intelligence: CVEs ranked by CISA KEV, EPSS and SSVC, distro-backport verdicts for server banners, a fact-check for hallucinated CVE claims, and assets newly in bug-bounty scope.
