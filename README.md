@@ -191,6 +191,7 @@ See also: [Tools: Security Considerations](https://modelcontextprotocol.io/speci
 
 ### Gateways & proxies
 
+- (21.12.2026) [Veilgate](https://github.com/Askeban/veilgate-secure-gateway) - Open-source (Apache-2.0) zero-trust enterprise MCP gateway in Go supporting Streamable HTTP, SSE, and inline stdio with OIDC/OAuth 2.1 (RFC 9728), SPIFFE/SPIRE mTLS & JWT-SVID, RFC 8693 token exchange, ~1.1µs in-process CEL RBAC, canonical SHA-256 tool pinning, DLP, and tamper-evident audit logs.
 - (03.12.2026) [Xainvault](https://xainvault.com) - Hosted registry for AI agent skills: scans each skill package, applies company policy and a named human approval, and serves only approved versions to Claude, ChatGPT, Cursor and VS Code over a remote MCP endpoint. Closed source, [free plan](https://xainvault.com/pricing).
 - (01.12.2026) [Scalekit](https://www.scalekit.com) - Hosted MCP gateway that connects AI agents to 1,100+ apps and 55,000+ tools. Each tool call runs with the end user's own credentials from a token vault, each agent only sees the tools it is given, and every call is audit-logged. Closed source, [free plan](https://www.scalekit.com/pricing).
 - (01.11.2026) [Loopthink](https://www.loopthink.ai) - Hosted MCP gateway that puts SSO, per-group tool permissions, field-level masking and a per-call audit log in front of business systems and APIs.
@@ -206,6 +207,7 @@ See also: [Tools: Security Considerations](https://modelcontextprotocol.io/speci
 
 ### Runtime protection & audit
 
+- (21.12.2026) [Taintwall](https://github.com/Askeban/taintwall) - Open-source (Apache-2.0) single-binary Go runtime information-flow firewall for LLM + MCP agents with deterministic taint tracking, wire-level secret virtualization (`«sec:...»`), dual enforcement (MCP block + LLM tool stripping), SHA-256 tool pinning, and EU AI Act Art. 12 hash-chained audit DAGs.
 - (14.12.2026) [AgentSight by eunomia-bpf](https://github.com/eunomia-bpf/agentsight) - Open-source (MIT) eBPF-based runtime observability and tracing for AI agents that intercepts TLS-encrypted LLM traffic, MCP stdio, and Linux kernel/process events from outside the agent to causally correlate intent with OS actions without modifying agent code. [Paper](https://arxiv.org/abs/2508.02736)
 - (11.12.2026) [PIC Standard by pic-standard](https://github.com/pic-standard/pic-standard) - Open standard and SDK that makes an agent justify every high-impact MCP tool call with a signed proposal, verified before the tool runs. Fail-closed MCP guard, live-argument binding so a changed argument is refused, unmapped tools denied by default.
 - (07.12.2026) [Vigil SOC by DeepTempo](https://github.com/Vigil-SOC/vigil) - Open-source (Apache 2.0) AI SOC that governs MCP-using agents: declare each agent in Git, judge its behavior from spans, gateway and identity logs, and block it at agentgateway with a Deny rule after a person approves. [Write-up](https://www.deeptempo.ai/blogs/agent-security-on-vigils-own-architecture)
