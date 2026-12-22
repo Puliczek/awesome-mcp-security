@@ -188,6 +188,7 @@ See also: [Tools: Security Considerations](https://modelcontextprotocol.io/speci
 - [mcpscan.ai](https://mcpscan.ai/)
 - [MCP-Shield – Detect security issues in MCP servers by riseandignite](https://github.com/riseandignite/mcp-shield)
 - [Snyk Agent Scan (formerly mcp-scan by invariantlabs-ai)](https://github.com/snyk/agent-scan)
+- [MCPGate - Free SHA-256 MCP manifest lockfile scanner and runtime tool-call guardrail](https://mcpgate.norynta.com) - Pin MCP server tool schemas with cryptographic SHA-256 lockfiles to prevent rug-pull tool poisoning and shadow-tool injection.
 
 ### Gateways & proxies
 
