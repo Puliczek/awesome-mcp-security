@@ -175,6 +175,7 @@ See also: [Tools: Security Considerations](https://modelcontextprotocol.io/speci
 
 ### Scanners & auditing
 
+- (22.12.2026) [CheckMCP](https://github.com/H129hj/checkmcp) - Open source (MIT) Python CLI (`audit-mcp`), GitHub Action and MCP server that audits live MCP servers and repositories against the OWASP MCP Top 10, detects tool poisoning, hardcoded secrets, command injection and tool-definition drift (rug-pulls) via baseline pinning, and scores schema context-cost.
 - (09.12.2026) [Agent Reliability Analyzer by Trustabl](https://github.com/trustabl/agent-reliability-analyzer) - Open source (Apache-2.0) deterministic static scanner that inventories MCP servers, agents and tools in source code and flags unsafe tool definitions, missing timeouts and missing guardrails, with SARIF output; also runs as a stdio MCP server.
 - (07.12.2026) [MCP Scanner by Cisco AI Defense](https://github.com/cisco-ai-defense/mcp-scanner) - Open source (Apache-2.0) Python CLI and REST API that scans MCP servers' tools, prompts, resources and source code with YARA rules, optional LLM-based analysis and the optional Cisco AI Defense API; also supports offline scans of exported tool definitions for CI.
 - (03.12.2026) [Frame by lambdasec](https://github.com/lambdasec/frame) - Open source (Apache-2.0) static analyzer that scans MCP server source for hidden characters and non-literal text in tool names, descriptions and schemas, and follows tool arguments and model output to dangerous sinks. Offline, no LLM needed. CLI, GitHub Action and MCP server.
