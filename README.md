@@ -232,6 +232,7 @@ See also: [Tools: Security Considerations](https://modelcontextprotocol.io/speci
 
 ### Testing & vulnerable labs
 
+- (19.12.2026) [Promptfoo by promptfoo](https://github.com/promptfoo/promptfoo) - Open-source (MIT) LLM red-teaming and evaluation framework for testing AI agents and MCP servers.
 - (27.07.2026) [Humanbound by humanbound](https://github.com/humanbound/humanbound) - Open source adversarial testing engine, SDK, and CLI for AI agents. Runs live-endpoint, multi-turn, and tool-abuse tests against your agent, then converts findings into deployable guardrail rules.
 - [MCP Tool Poisoning Experiments by invariantlabs-ai](https://github.com/invariantlabs-ai/mcp-injection-experiments)
 - [Damn Vulnerable MCP Server by harishsg993010](https://github.com/harishsg993010/damn-vulnerable-MCP-server)
