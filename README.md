@@ -183,6 +183,8 @@ See also: [Tools: Security Considerations](https://modelcontextprotocol.io/speci
 
 ### Scanners & auditing
 
+- (23.12.2026) [mcp-desktop-guard by Gao2612](https://github.com/Gao2612/mcp-desktop-guard) - Open source (MIT) TypeScript static auditor for Electron AI desktop clients, MCP servers and local AI plugins: 28 rules mapped to CWE and the OWASP Agentic Top 10, cross-file taint analysis, SARIF output and a GitHub Action.
+
 - (09.12.2026) [Agent Reliability Analyzer by Trustabl](https://github.com/trustabl/agent-reliability-analyzer) - Open source (Apache-2.0) deterministic static scanner that inventories MCP servers, agents and tools in source code and flags unsafe tool definitions, missing timeouts and missing guardrails, with SARIF output; also runs as a stdio MCP server.
 - (07.12.2026) [MCP Scanner by Cisco AI Defense](https://github.com/cisco-ai-defense/mcp-scanner) - Open source (Apache-2.0) Python CLI and REST API that scans MCP servers' tools, prompts, resources and source code with YARA rules, optional LLM-based analysis and the optional Cisco AI Defense API; also supports offline scans of exported tool definitions for CI.
 - (03.12.2026) [Frame by lambdasec](https://github.com/lambdasec/frame) - Open source (Apache-2.0) static analyzer that scans MCP server source for hidden characters and non-literal text in tool names, descriptions and schemas, and follows tool arguments and model output to dangerous sinks. Offline, no LLM needed. CLI, GitHub Action and MCP server.
