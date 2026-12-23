@@ -211,6 +211,7 @@ See also: [Tools: Security Considerations](https://modelcontextprotocol.io/speci
 
 ### Runtime protection & audit
 
+- (19.12.2026) [Lelu by Lelu-ai](https://github.com/Lelu-ai/lelu) - Open-source (MIT) authorization engine for AI agents. Checks every MCP tool call against policy before it runs: allow, deny, hold for human review or redirect to a safer tool. Pins tool definitions, scans tool output for prompt injection and keeps an audit log.
 - (16.12.2026) [AgentLeak by yagobski](https://github.com/yagobski/agentleak) - Open source (MIT) Python SDK, CLI and MCP server that tests AI agents for personal-data and secret leaks across tool calls, shared memory, messages and logs. Its `agentleak proxy` sits in front of an MCP server and allows, redacts or blocks each tool call against a privacy policy.
 - (14.12.2026) [AgentSight by eunomia-bpf](https://github.com/eunomia-bpf/agentsight) - Open-source (MIT) eBPF-based runtime observability and tracing for AI agents that intercepts TLS-encrypted LLM traffic, MCP stdio, and Linux kernel/process events from outside the agent to causally correlate intent with OS actions without modifying agent code. [Paper](https://arxiv.org/abs/2508.02736)
 - (11.12.2026) [PIC Standard by pic-standard](https://github.com/pic-standard/pic-standard) - Open standard and SDK that makes an agent justify every high-impact MCP tool call with a signed proposal, verified before the tool runs. Fail-closed MCP guard, live-argument binding so a changed argument is refused, unmapped tools denied by default.
