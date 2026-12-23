@@ -199,6 +199,7 @@ See also: [Tools: Security Considerations](https://modelcontextprotocol.io/speci
 
 ### Gateways & proxies
 
+- (23.12.2026) [AgentKeyRoute](https://agentkeyroute.com) - Hosted AI governance gateway that sits between agents and their MCP servers: each tool call is allowed, blocked or held for a person's approval, blocked tools are hidden from the agent, secrets and personal data are redacted from tool arguments and results, and every call is written to an audit log. Local MCP servers can be wrapped on the user's machine. Closed source, [free plan](https://agentkeyroute.com/pricing).
 - (03.12.2026) [Xainvault](https://xainvault.com) - Hosted registry for AI agent skills: scans each skill package, applies company policy and a named human approval, and serves only approved versions to Claude, ChatGPT, Cursor and VS Code over a remote MCP endpoint. Closed source, [free plan](https://xainvault.com/pricing).
 - (01.12.2026) [Scalekit](https://www.scalekit.com) - Hosted MCP gateway that connects AI agents to 1,100+ apps and 55,000+ tools. Each tool call runs with the end user's own credentials from a token vault, each agent only sees the tools it is given, and every call is audit-logged. Closed source, [free plan](https://www.scalekit.com/pricing).
 - (01.11.2026) [Loopthink](https://www.loopthink.ai) - Hosted MCP gateway that puts SSO, per-group tool permissions, field-level masking and a per-call audit log in front of business systems and APIs.
