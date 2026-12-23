@@ -27,6 +27,8 @@ In **Tools and code**, add your entry on top of the matching subsection (Scanner
 
 One pull request per entry (or per set of links from the same source). Don't change other entries, the formatting or the line endings.
 
+By contributing, you agree to release your contribution under the [CC0 1.0](LICENSE) license.
+
 <br><br>
 If you don't want to PR/commit, you can [add new issue to project](https://github.com/Puliczek/awesome-mcp-security/issues/new) to share.
 
