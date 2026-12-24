@@ -243,6 +243,7 @@ See also: [Tools: Security Considerations](https://modelcontextprotocol.io/speci
 - [Damn Vulnerable MCP Server by harishsg993010](https://github.com/harishsg993010/damn-vulnerable-MCP-server)
 
 ## 💾 MCP Security Servers
+- (24.12.2026) [Sophon MCP by Sophon-LLC](https://github.com/Sophon-LLC/sophon-mcp) - Zero-dependency MIT MCP server (stdio & Streamable HTTP; Official MCP Registry `io.github.Sophon-LLC/sophon-mcp`) for local PDF black-box redaction and metadata leak auditing with a single-pass O(N) `/FlateDecode` stream scanner and zero document uploads.
 - (19.12.2026) [Wazuh MCP Server by alokemajumder](https://github.com/alokemajumder/Wazuh-MCP-Server) - MCP server for Wazuh SIEM/XDR (4.8–4.14 and 5.0): alert triage, vulnerability and compliance queries, threat hunting and confirmed active response, with OAuth, scoped API keys and audit logging.
 - (08.12.2026) [Page check by Astroware](https://check.astroware.ai) - Free tool that checks a web page for hidden text addressed to AI agents. Agents can call it over MCP at `https://check.astroware.ai/mcp` (tools `read_page`, `check_page`, `check_content`) with no sign-up.
 - (07.12.2026) [Scanify MCP Server by techkar1m](https://scanify.to/developers/agents) - Hosted MCP server that checks a link before an agent opens it, and a sign-in or payment page before it types a password or pays, answering allow, review or block with the reasons. Free without a key.
