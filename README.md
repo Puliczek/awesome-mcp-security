@@ -214,6 +214,7 @@ See also: [Tools: Security Considerations](https://modelcontextprotocol.io/speci
 
 ### Runtime protection & audit
 
+- (25.12.2026) [fencectl by pineandpeat](https://github.com/pineandpeat/fencectl) - Local policy checks and audit records for tool calls on explicitly proxied MCP connections.
 - (21.12.2026) [Spring AI Playground by spring-ai-community](https://github.com/spring-ai-community/spring-ai-playground) - Open-source (Apache 2.0) desktop app that checks MCP tools before they run. A tool your AI builds goes live only after its test run passes. Publishing, deleting or changing what is exposed waits for your approval by default. Every call is recorded.
 - (19.12.2026) [Lelu by Lelu-ai](https://github.com/Lelu-ai/lelu) - Open-source (MIT) authorization engine for AI agents. Checks every MCP tool call against policy before it runs: allow, deny, hold for human review or redirect to a safer tool. Pins tool definitions, scans tool output for prompt injection and keeps an audit log.
 - (16.12.2026) [AgentLeak by yagobski](https://github.com/yagobski/agentleak) - Open source (MIT) Python SDK, CLI and MCP server that tests AI agents for personal-data and secret leaks across tool calls, shared memory, messages and logs. Its `agentleak proxy` sits in front of an MCP server and allows, redacts or blocks each tool call against a privacy policy.
