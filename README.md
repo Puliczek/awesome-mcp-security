@@ -51,6 +51,7 @@ See also: [Tools: Security Considerations](https://modelcontextprotocol.io/speci
 
 ## 📃 Papers
 
+- (2026-12) [QAT: Offline-Verifiable Receipts for Autonomous Agent Actions by Yousof Almalkawi](https://yousofalali.github.io/qat/papers/qat-flight-recorder-2026.html) - Local-first evidence layer for MCP-routed tool calls: signed capability scopes, a deterministic default-deny policy core, a signed hash-chained ledger, and portable `.qat-proof` bundles that verify offline. Author-run, single-host draft: a reference policy contained 128/128 seeded attacks and 0/11 hostile payloads reached a proxied MCP child; not peer reviewed or independently audited.
 - (2026-12) [AgentWAF: Securing the Model Context Protocol at Runtime - An Empirical Audit of 90 MCP Servers and Two-Layer Inline Enforcement by Vivek Parikh](https://doi.org/10.5281/zenodo.25198682)
 - (2026-11) [Per-Attack Blocking Hides Catalog Vulnerability: A Weakest-Link Analysis of Tool Manifests by Karthik Karunanithi](https://arxiv.org/abs/2611.31338)
 - (2026-11) [Fail-Closed Authorization for Tool-Using AI Agents: A Capability Contract and Case Study by Andrey Lesnikov](https://doi.org/10.5281/zenodo.24075886) - Deny-by-default pre-execution gate (Agent Security Contract) for MCP and agent tool calls with SHA-256 tool-catalog pinning, argument constraints, and JSON evidence envelopes; evaluated on 60 adversarial probes, 66 corpus scenarios, and 132 AgentDojo v1.2 traces. [Summary](https://justrunme.com/research/fail-closed-authorization-ai-agents/).
