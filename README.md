@@ -234,6 +234,7 @@ See also: [Tools: Security Considerations](https://modelcontextprotocol.io/speci
 - (20.02.2026) [Cordum by cordum-io](https://github.com/cordum-io/cordum) - Agent orchestration platform with a native MCP server: a safety kernel evaluates policies before any tool executes, output scanning checks tool results for PII, secrets and prompt injection, and every tool call and policy decision is audited.
 - [MCP Defender - Blocks malicious MCP traffic](https://github.com/MCP-Defender/MCP-Defender)
 - [MCP-Dandan](https://github.com/82ch/MCP-Dandan) - Desktop security tool for real-time monitoring, threat detection, and control of MCP tool invocations.
+- [ChronoVM](https://github.com/apenugon/chronovm) - Hardware-isolated Linux 6.12 KVM microVMs and Tier-0 Wasm sandboxes exposed over Streamable HTTP MCP (`https://chronovm.com/mcp`) with Split-TCB brokered secrets (zero tenant secrets inside the VMM), per-tenant user/mount/PID namespaces + seccomp-bpf, virtio-net SSRF egress filtering, spend-capped worker tokens, and verifiable Ed25519 execution receipts ([security docs](https://chronovm.com/docs/security)).
 
 ### Testing & vulnerable labs
 
