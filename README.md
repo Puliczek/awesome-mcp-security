@@ -84,6 +84,7 @@ See also: [Tools: Security Considerations](https://modelcontextprotocol.io/speci
 
 ### 2026
 
+- (28.12.2026) [Your mcp.json is executable code by Antonina Lewicka](https://antoninalewicka.github.io/posts/mcp-json-is-executable-code/) - Goes through 11 common security mistakes in `.mcp.json` and IDE configs (unpinned `npx`/Docker, shell wrappers, hardcoded secrets, broad filesystem paths, `0.0.0.0` and DNS rebinding), with CVE examples and ways to catch or isolate them.
 - (23.12.2026) [980 MCP servers probed: findings by pattern by xuci-LAY](https://github.com/xuci-LAY/mcpsmelt/blob/main/ANALYSIS.md) - Read-only probes of 980 npm and PyPI MCP servers, with raw JSON-RPC transcripts and a one-command repro for each finding.
 - (23.12.2026) [Public MCP Vulnerability Cases: 7 Threat Types, Detection & Fixes by Supradim](https://supradim.com/blog/mcp-vulnerabilities) - Defensive breakdown of 7 MCP vulnerability classes mapped to public CVE records (tool poisoning, indirect prompt injection, credential leaks, STDIO RCE, auth bypass, supply-chain packages, config tampering), with a detection/fix matrix and a 10-item self-check list.
 - (23.12.2026) [2027 MCP and AI agent attack checklist by Breakpass](https://github.com/breakpass/mcp-security-checklist-2027) - 25 checks for MCP servers and agents that use tools, each with a test to run on your own system, a fix and a primary source, mapped to the OWASP MCP Top 10.
