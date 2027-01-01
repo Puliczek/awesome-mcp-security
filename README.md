@@ -82,6 +82,10 @@ See also: [Tools: Security Considerations](https://modelcontextprotocol.io/speci
 
 ## 📕 Articles, X threads and Blog Posts
 
+### 2027
+
+- (01.01.2027) [How Invisible Unicode Tags and IPv6-Mapped SSRF Bypass MCP Tool Guardrails (and How to Stop Them in <1ms) by Y. Elmagdouby](https://dev.to/elmagdoubysudo/how-invisible-unicode-tags-and-ipv6-mapped-ssrf-bypass-mcp-tool-guardrails-and-how-to-stop-them-in-m2e) - Technical breakdown of three MCP stdio bypass classes (Unicode Tag/Variation Selector/BiDi tool poisoning, obfuscated and DNS-rebinding SSRF including IPv6-mapped metadata and zone IDs, and regex-only DLP false positives), with linear-time Python stdlib patterns and an open-source zero-dependency reference proxy.
+
 ### 2026
 
 - (29.12.2026) [MCP server security checklist by Hackerbane](https://hackerbane.com/research/mcp-server-security-checklist) - Code-level checks for transport binding, tool permissions, subprocess arguments, paths, SSRF and schema pinning, with examples from fixes in open-source projects.
